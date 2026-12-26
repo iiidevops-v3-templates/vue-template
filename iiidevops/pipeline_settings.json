@@ -1,0 +1,5 @@
+{
+    "name": "Vue Template",
+    "description": "A small Vue 3 and TypeScript project to start from: an example page, tests and a Dockerfile with nginx.",
+    "arguments": []
+}

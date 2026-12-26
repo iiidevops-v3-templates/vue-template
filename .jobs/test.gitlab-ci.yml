@@ -1,0 +1,12 @@
+test::vue:
+  stage: test
+  image: node:26-alpine
+  needs: [] # does not wait for the scans
+  script:
+    - npm ci
+    - npm test
+    - npm run build
+  artifacts:
+    when: always
+    reports:
+      junit: test-results/junit.xml
