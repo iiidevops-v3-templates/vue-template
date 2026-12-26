@@ -25,6 +25,7 @@ Then open <http://localhost:5173/>.
 | Check the types and build | `npm run build`; the result is in `dist/` |
 | Add a package | `npm install <package>`, and commit `package-lock.json` too |
 | Call an API while developing | Set [`server.proxy`](https://vite.dev/config/server-options#server-proxy) in `vite.config.ts` |
+| Serve it below a path, such as `/app/` | Set [`base`](https://vite.dev/config/shared-options#base) in `vite.config.ts`, or the page stays empty |
 | Add pages | Install [Vue Router](https://router.vuejs.org/). `nginx.conf` already sends every path to the app |
 
 ## Run it in a container

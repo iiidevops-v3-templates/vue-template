@@ -25,6 +25,7 @@ npm run dev
 | 檢查型別並建置 | `npm run build`，結果在 `dist/` |
 | 新增套件 | `npm install <套件>`，並一起提交 `package-lock.json` |
 | 開發時呼叫 API | 在 `vite.config.ts` 設定 [`server.proxy`](https://vite.dev/config/server-options#server-proxy) |
+| 放在子路徑，例如 `/app/` | 在 `vite.config.ts` 設定 [`base`](https://vite.dev/config/shared-options#base)，否則頁面會是空白 |
 | 新增其他頁面 | 安裝 [Vue Router](https://router.vuejs.org/)。`nginx.conf` 已設定讓所有路徑都進入這個應用程式 |
 
 ## 用容器執行
