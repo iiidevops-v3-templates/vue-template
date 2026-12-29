@@ -7,5 +7,7 @@ export default defineConfig({
     environment: 'jsdom',
     // The CI job shows the results from this file
     reporters: ['default', ['junit', { outputFile: 'test-results/junit.xml' }]],
+    // Only with --coverage, as in the CI job
+    coverage: { reporter: ['text', 'lcovonly'] },
   },
 })
